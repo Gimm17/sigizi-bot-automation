@@ -63,7 +63,7 @@ Bot membaca data secara presisi berdasarkan format berikut (baris 1 adalah heade
 | 🅰️ Kolom A | 🅱️ Kolom B | 🇨 Kolom C | 🇩 Kolom D | 🇪 Kolom E | 🇫 Kolom F |
 | --- | --- | --- | --- | --- | --- |
 | **Desa/Kelurahan** | **Posyandu** | **Usia (Bulan)** | **Nama Anak** | **Bulan Pengukuran** | **Code** *(Opsional)* |
-| Kasiguncu | Mawar Merah 2 | 48 | Wahyu Pratama | Januari | *[Kosong / M / P]* |
+| Nama Desa | Nama Posyandu 1 | 48 | Mas Jowo | Januari | *[Kosong / M / P]* |
 
 > **💡 Apa itu Kolom Code?**
 > - **Kosong:** Semua pertanyaan checklist KIA dijawab **"YA"**.
