@@ -11,6 +11,19 @@ report_*.txt
 log_*.txt
 log_hasil.txt
 
+# Ignore sensitive and debug
+session.json
+debug_*.png
+*.zip
+sigizi_v4/
+
+# Ignore GUI and old experimental scripts
+bot_sigizi_app.py
+bot_sigizi_gui.py
+bot_sigizi_manual.py
+bot_sigizi.py
+BotSiGizi.bat
+
 # Python cache
 __pycache__/
 *.pyc
