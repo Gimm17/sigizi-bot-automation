@@ -67,9 +67,8 @@ Bot membaca data secara presisi berdasarkan format berikut (baris 1 adalah heade
 
 > **💡 Apa itu Kolom Code?**
 > - **Kosong:** Semua pertanyaan checklist KIA dijawab **"YA"**.
-> - **M (Masalah Ringan):** 2 pertanyaan dipilih secara acak (random) dijawab **"TIDAK"**, sisanya "YA".
-> - **P (Masalah Berat):** 6 pertanyaan dipilih secara acak (random) dijawab **"TIDAK"**, sisanya "YA".
-
+> - **M (Masalah Ringan)**
+> - **P (Masalah Berat)**
 ---
 
 ## 💻 Penggunaan Cepat (CLI)
