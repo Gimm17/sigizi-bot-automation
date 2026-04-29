@@ -93,7 +93,7 @@ python bot_sigizi_v7.py --limit 10 --dry-run
 
 ### Filter Desa dan Bulan Tertentu
 ```bash
-python bot_sigizi_v7.py --desa "Kasiguncu" --bulan "Januari" --auto
+python bot_sigizi_v7.py --desa "NAMADESA" --bulan "Januari" --auto
 ```
 
 ---
