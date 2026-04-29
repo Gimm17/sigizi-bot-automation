@@ -1,0 +1,26 @@
+# Ignore all excel files
+*.xlsx
+*.xls
+
+# Except template
+!data_balita_template.xlsx
+
+# Ignore reports and logs
+report_*.md
+report_*.txt
+log_*.txt
+log_hasil.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+env/
+.env
+
+# Build outputs
+build/
+dist/
+*.spec
