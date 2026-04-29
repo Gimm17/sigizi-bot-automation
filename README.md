@@ -15,7 +15,7 @@
 Dibangun dengan Python & Playwright, bot ini mengurangi ratusan jam kerja manual tenaga kesehatan (nakes) menjadi hitungan menit, dengan tingkat akurasi tinggi dan laporan (*audit trail*) yang komprehensif.
 
 ## **DIBANGUN DENGAN TUJUAN MEMPERMUDAH PARA NAKES, KARENA WEBSITE PEMERINAH JUSTRU MEMPERSULIT NAKES DENGAN INPUT MANUAL**
-## **JUGA KALO BUAT WEBSITE ITU PAKE OTAK BUKAN PAKE AI**
+## **JUGA KALO BUAT WEBSITE ITU PAKE OTAK BUKAN PAKE FULL AI**
 
 ---
 
