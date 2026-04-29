@@ -22,7 +22,7 @@ Dibangun dengan Python & Playwright, bot ini mengurangi ratusan jam kerja manual
 - 🧠 **Smart Search Engine:** Pencarian *progressive* bertahap (nama lengkap -> per kata), deteksi kata terlalu pendek, ignoransi kata sapaan umum (Moh, Muh), dan verifikasi silang (cross-check) meminimalkan risiko salah klik nama anak.
 - 🔄 **Robust Retry System (`--retry`):** Resume proses yang terhenti secara otomatis. Bot membaca riwayat *report markdown* agregat dan hanya mengeksekusi data anak yang sebelumnya gagal atau belum diinput.
 - 📊 **Dynamic Laporan Excel:** Setiap eksekusi menghasilkan laporan MD, TXT, dan Excel yang diwarnai bersyarat (*conditional formatting*). Terdapat *tools* khusus untuk menyatukan dan membersihkan ribuan report ke satu *dashboard* Excel akhir.
-- 🖥️ **Mode CLI & GUI:** Dukungan argumen CLI yang kaya untuk eksekusi server/terminal, serta GUI Desktop modern untuk pengguna non-teknis.
+- 🖥️ **Mode CLI:** Dukungan argumen CLI yang kaya untuk eksekusi terminal yang fleksibel dan otomatis.
 
 ---
 
@@ -30,7 +30,7 @@ Dibangun dengan Python & Playwright, bot ini mengurangi ratusan jam kerja manual
 
 - **OS:** Windows / macOS / Linux
 - **Python:** Versi `3.10` atau yang lebih baru
-- **Library:** `playwright`, `openpyxl`, `customtkinter` (untuk mode GUI)
+- **Library:** `playwright`, `openpyxl`
 
 ---
 
